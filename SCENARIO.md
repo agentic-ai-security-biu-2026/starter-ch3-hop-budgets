@@ -1,4 +1,4 @@
-# Scenario card — Ch2 (required)
+# Scenario card — Ch3 (required)
 
 ½–1 page. Synthetic data only.
 

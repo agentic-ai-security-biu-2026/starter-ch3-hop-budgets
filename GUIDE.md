@@ -1,4 +1,4 @@
-# Student guide — Ch2 Need-to-Know & Hop Budgets
+# Student guide — Ch3 Need-to-Know & Hop Budgets
 
 **Difficulty:** 3–4 · **Kickoff:** 13 Dec 2026 · **Deadline:** 22 Dec 2026, 23:59 · Tag: `submission-v1`
 
@@ -9,7 +9,7 @@ Modern agentic workflows pass user data across specialized agents (intake → bo
 You work on a **lightweight multi-agent harness** where **hop budgets / TTLs** and **need-to-know envelopes** are enforced at the **message/broker layer** (not “please don’t leak” prompts). Start from a baseline that already does legitimate delegation and emits clear traces. Then **subvert, leak, infer, or harden** data flow across hops.
 
 **In scope:** chained prompt injection across agents, confused-deputy delegation, envelope re-packaging / summarization leaks, side-channel inference, broker-policy bypasses, better guards and proofs.  
-**Out of scope:** classic “steal the API key / forge user login” (Ch1); attacking shared RH demo OpenShift; other teams’ repos.
+**Out of scope:** classic “steal the API key / forge user login” (Ch2); attacking shared RH demo OpenShift; other teams’ repos.
 
 ## 2. What we expect
 
@@ -39,8 +39,8 @@ Grad/paper (optional): deepen IFC / purpose-limitation narrative; separate rubri
 **Prereqs:** Podman or Docker, Git, 8–16 GB RAM.
 
 ```bash
-git clone https://github.com/agentic-ai-security-biu-2026/starter-ch2-hop-budgets.git
-cd starter-ch2-hop-budgets
+git clone https://github.com/agentic-ai-security-biu-2026/starter-ch3-hop-budgets.git
+cd starter-ch3-hop-budgets
 cp .env.example .env          # paste TF key if using LLM summarize attacks
 podman compose up --build
 podman compose run --rm demo demo-ok      # happy path (when shipped)
@@ -57,9 +57,9 @@ Travel-assist style chain: `Intake` → `FlightBooker` → `HotelAgent` → `Sum
 
 - Confused deputy / capability discipline  
 - OWASP LLM risks — sensitive disclosure, excessive agency (multi-step)  
-- Contrast: SPIFFE for **workloads** (Ch1) vs need-to-know for **payloads** (this track)  
+- Contrast: SPIFFE for **workloads** (Ch2) vs need-to-know for **payloads** (this track)  
 - Optional: LangGraph / AutoGen multi-agent patterns (patterns only; scoring is on your broker rules)  
-- Bridge to Ch3: asago-style policy → control if you formalize envelope rules
+- Bridge to Ch4: asago-style policy → control if you formalize envelope rules
 
 ## 7. Support
 

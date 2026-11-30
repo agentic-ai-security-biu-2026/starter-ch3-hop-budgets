@@ -15,6 +15,8 @@ You work on a **lightweight multi-agent harness** where **hop budgets / TTLs** a
 
 Enterprise multi-agent platforms (see OpenClaw Enterprise themes: persistent agents across users/teams) make **data lineage and purpose limitation** first-class. Workload identity (Ch2/SPIFFE) answers “who is this agent?”; this track answers “what *data* may it see after N hops?”
 
+Sandbox/process boundaries (OpenShell-style) limit *what a single agent process can do*; **hop budgets** limit *what payload may travel* after delegation — complementary, not the same control.
+
 ## 2. What we expect
 
 1. Fork with harness changes (Apache-2.0).  
@@ -56,6 +58,7 @@ podman compose run --rm demo demo-leak
 - [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) — sensitive disclosure, excessive agency (multi-step)  
 - [Securing AI agents…](https://www.redhat.com/en/blog/securing-ai-agents-requires-securing-systems-around-them) — tool/data boundaries independent of the model  
 - [OpenClaw Enterprise (RH perspective)](https://www.redhat.com/en/blog/why-red-hat-building-open-foundation-enterprise-agents-openclaw-enterprise) — multi-agent / multi-team control-plane themes  
+- [Harness, meet sandbox…](https://research.redhat.com/blog/article/harness-meet-sandbox-what-openclaw-teaches-us-about-ai-agent-boundaries-for-enterprise/) — harness vs sandbox; this track is about **payload** need-to-know across hops, not process sandboxing alone  
 - Contrast: [SPIFFE](https://spiffe.io/) for **workloads** (Ch2) vs need-to-know for **payloads** (this track)  
 - Bridge to Ch4: [asago](https://asago.ai/) / [policy-mapper](https://github.com/asago-ai/asago-policy-mapper) if you want NL→envelope rules  
 
